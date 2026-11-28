@@ -1,0 +1,8 @@
+{
+  "appId": "br.com.dihomecare.app",
+  "appName": "Dihomecare",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
